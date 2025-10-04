@@ -2,8 +2,10 @@
     link:
       create: true
       relink: true
+    shell:
+      quiet: true
 
-- clean: ['~', '~/.config']
+- clean: ['~', '~/.config', '~/.gnupg']
 
 - link:
     ~/.agignore:
@@ -18,7 +20,7 @@
     ~/.emacs:
     ~/.gitconfig:
     ~/.gitignore_global:
-    ~/.gnupg/gpg.conf:
+    ~/.gnupg/gpg.conf: gnupg/gpg.conf
     ~/.haskeline:
     ~/.hgrc:
     ~/.inputrc:
@@ -45,7 +47,7 @@
   - git submodule sync --recursive
   # the following have to run after linking ~/.gitconfig
   - git update-submodules
-  - >
+  - >-
     git cleanall -f
     emacs.d/vendor/
     irssi/scripts/vendor/
