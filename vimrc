@@ -258,7 +258,7 @@ let g:markdown_folding = 1
 
 " fugitive
 set tags^=.git/tags;~
-
+set rtp+=/opt/homebrew/opt/fzf
 "---------------------
 " Local customizations
 "---------------------

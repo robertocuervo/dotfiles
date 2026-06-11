@@ -43,3 +43,4 @@ fi
 if [ -f ~/.shell_private ]; then
     source ~/.shell_private
 fi
+. "$HOME/.cargo/env"

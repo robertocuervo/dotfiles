@@ -105,6 +105,8 @@
 
 [user]
 	useConfigOnly = true
+	email = rcuervo@meteomatics.com
+	name = Roberto Cuervo
 
 [http]
 	cookieFile = ~/.gitcookies
@@ -118,3 +120,7 @@
 # Allow local customizations in the .gitconfig_local file
 [include]
 	path = ~/.gitconfig_local
+[url "https://github"]
+	insteadOf = git://github
+[url "git@gitlab.meteomatics.com:"]
+	insteadOf = https://gitlab.meteomatics.com/
