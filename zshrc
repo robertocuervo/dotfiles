@@ -46,3 +46,5 @@ fi
 if [ -f ~/.shell_private ]; then
     source ~/.shell_private
 fi
+export FPATH="Users/robertocuervo/eza/completions/zsh:$FPATH"
+source $(brew --prefix)/share/zsh-history-substring-search/zsh-history-substring-search.zsh
