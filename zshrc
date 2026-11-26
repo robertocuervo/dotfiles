@@ -48,3 +48,15 @@ if [ -f ~/.shell_private ]; then
 fi
 export FPATH="Users/robertocuervo/eza/completions/zsh:$FPATH"
 source $(brew --prefix)/share/zsh-history-substring-search/zsh-history-substring-search.zsh
+
+
+# Load Angular CLI autocompletion.
+source <(ng completion script)
+
+
+
+
+
+
+
+export STM32_PRG_PATH=/Applications/STMicroelectronics/STM32Cube/STM32CubeProgrammer/STM32CubeProgrammer.app/Contents/MacOs/bin

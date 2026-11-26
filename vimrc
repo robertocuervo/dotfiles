@@ -11,8 +11,9 @@ syntax on
 
 set autoindent
 " show matching braces when text indicator is over them
-set showmatch 
-
+set showmatch
+" use the system clipboard
+set clipboard=unnamedplus,unnamed
 
 " highlight current line, but only in active window
 augroup CursorLineOnlyInActiveWindow
